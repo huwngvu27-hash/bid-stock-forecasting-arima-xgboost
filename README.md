@@ -44,7 +44,7 @@ Forecasting the daily closing price of **BID (BIDV)** with a classical time-seri
 
 **XGBoost (Python)**
 ```bash
-git clone https://github.com/<your-username>/bid-stock-forecasting-arima-xgboost.git
+git clone https://github.com/huwngvu27-hash/bid-stock-forecasting-arima-xgboost.git
 cd bid-stock-forecasting-arima-xgboost
 pip install -r requirements.txt
 cd notebooks
